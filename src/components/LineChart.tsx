@@ -288,7 +288,7 @@ export default function LineChart({
         }
       });
     }
-  }, [categories, series, theme, title, subtitle, commentary, showGrid, showLegend, width, height]);
+  }, [categories, series, theme, title, subtitle, commentaryTitle, commentary, commentaryFontSize, showGrid, showLegend, width, height]);
 
   const hasCommentary = commentary.length > 0;
   const commentaryWidth = hasCommentary ? 300 : 0;
